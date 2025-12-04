@@ -11,7 +11,7 @@ export default function ProductCard({ product, cart, updateQuantity, addToCart }
 
   return (
     <div className="card product-card">
-      {/* Navigate to Product Details page */}
+      
       <Link to={`/product/${product.id}`}>
         <img src={imgSrc} alt={product.name} className="product-img" />
       </Link>
